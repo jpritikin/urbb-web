@@ -13,7 +13,8 @@ import * as path from "path";
 import * as os from "os";
 import { PRODUCTS, resolveStripeProductId } from "../functions/config/products";
 
-const CURSOR_FILE = path.join(os.homedir(), ".urbb-book-orders-cursor");
+const STATE_DIR = path.join(process.env.XDG_STATE_HOME || path.join(os.homedir(), ".local", "state"), "urbb");
+const CURSOR_FILE = path.join(STATE_DIR, "book-orders-cursor");
 
 interface StripeEvent {
     id: string;
@@ -73,6 +74,7 @@ function readCursor(): number {
 }
 
 function writeCursor(timestamp: number) {
+    fs.mkdirSync(STATE_DIR, { recursive: true });
     fs.writeFileSync(CURSOR_FILE, String(timestamp));
 }
 
