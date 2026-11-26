@@ -15,10 +15,6 @@ The book covers 🌿 DMT's role in ayahuasca, but the brew's other components al
 
 The rosemary recipe for chronic nausea 🤢 in the Santo Daime chapter works, but it tastes almost as bad as Daime itself. A refinement is much more pleasant. Combine 650 mL of water with four drops of food-grade peppermint (Mentha piperita) essential oil, eight drops of food-grade copaiba essential oil, and a half cup of white vinegar (5% acetic acid). Sip as needed to help clear the palate and settle the stomach.
 
-### Kykeon 🍵 Rediscovered!
-
-Stahl's identification of a plausible recipe for kykeon is the kind of claim that sounds too dramatic to be real. But I encourage you to meander through the [Stahl shrine](https://brambles.joshuapritikin.com/docs/psychoactive/stahl-shrine/) and judge for yourself.
-
 ### Cannabis: More Favorites 🌱 [TODO]
 
 This one comes with a caveat the size of Colorado: My favorites are *spectacular*. But are they really? Even taking the same precisely measured recipes, will two people following the same protocol have similar experiences? The cannabis experimentation journal that I featured in Chapter 8 was [not a fictional conceit](https://brambles.joshuapritikin.com/docs/psychoactive/cannabis/).
