@@ -1,6 +1,6 @@
 ---
 title: "Promise"
-version: "v1.3.4"
+version: "v1.3.7"
 ---
 
 ## Introduction

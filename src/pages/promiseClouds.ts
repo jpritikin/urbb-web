@@ -8,14 +8,14 @@ const VERTICAL_MARGIN_RATIO = 0.6;
 const LIGHT_MODE_OPACITY = 0.45;
 const DARK_MODE_OPACITY = 0.25;
 
-const WIND_MAGNITUDE_MIN_PXPS = 0;
-const WIND_MAGNITUDE_MAX_PXPS = 22;
+const WIND_MAGNITUDE_MIN_PXPS = 3;
+const WIND_MAGNITUDE_MAX_PXPS = 40;
 const WIND_MAGNITUDE_CHANGE_MIN_SEC = 8;
 const WIND_MAGNITUDE_CHANGE_MAX_SEC = 20;
 
 // Direction changes on its own, slower timer so left/right flips are rarer
 // and more deliberate than the speed wandering within a direction.
-const WIND_DIRECTIONS = [-1, 0, 1];
+const WIND_DIRECTIONS = [-1, 1];
 const WIND_DIRECTION_CHANGE_MIN_SEC = 120;
 const WIND_DIRECTION_CHANGE_MAX_SEC = 600;
 
